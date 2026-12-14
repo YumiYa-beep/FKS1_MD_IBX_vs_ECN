@@ -1,0 +1,9 @@
+Using 8 threads
+Read 6 sequences (type: Protein) from clustalo-I20260819-054737-0159-98341439-p1m.sequence
+not more sequences (6) than cluster-size (100), turn off mBed
+Calculating pairwise ktuple-distances...
+Ktuple-distance calculation progress: 0 % (0 out of 21)Ktuple-distance calculation progress: 4 % (1 out of 21)Ktuple-distance calculation progress: 9 % (2 out of 21)Ktuple-distance calculation progress: 14 % (3 out of 21)Ktuple-distance calculation progress: 52 % (11 out of 21)Ktuple-distance calculation progress: 66 % (14 out of 21)Ktuple-distance calculation progress done. CPU time: 0.02u 0.00s 00:00:00.02 Elapsed: 00:00:00
+Guide tree written to clustalo-I20260819-054737-0159-98341439-p1m.dnd
+Guide-tree computation done.
+Progressive alignment progress: 20 % (1 out of 5)Progressive alignment progress: 40 % (2 out of 5)Progressive alignment progress: 60 % (3 out of 5)Progressive alignment progress: 80 % (4 out of 5)Progressive alignment progress: 100 % (5 out of 5)Progressive alignment progress done. CPU time: 2.96u 0.60s 00:00:03.56 Elapsed: 00:00:04
+Alignment written to clustalo-I20260819-054737-0159-98341439-p1m.clustal_num
